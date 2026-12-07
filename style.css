@@ -1,0 +1,552 @@
+/*
+    Shine and Glow Beauty and Wellness - style.css
+    COLOUR PALETTE
+    Main colour (burgundy):   #5D0F17
+    Hover burgundy:           #7B0D22
+    Footer deep burgundy:     #300000
+    Dark ink (text):          #240409
+    Accent colour (gold):     #E0B25A
+    Neutral background:       #F2F0ED
+    Soft blush background:    #EFE2DF
+    White:                    #FFFFFF
+    Fonts: Cormorant Garamond (Google Font) for headings, Arial for body text
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-bottom: 76px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #240409;
+    background-color: #F2F0ED;
+}
+
+h1, h2, h3 {
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+/* 40 to 60 characters per line for comfortable reading (Module 2.5) */
+p {
+    margin-bottom: 14px;
+    max-width: 520px;
+}
+
+a {
+    color: #5D0F17;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+ul {
+    padding-left: 20px;
+    margin-bottom: 14px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+::selection {
+    background-color: #E0B25A;
+    color: #240409;
+}
+
+/* Main centred layout container */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 48px 0;
+}
+
+.blush {
+    background-color: #EFE2DF;
+}
+
+.dark {
+    background-color: #5D0F17;
+    color: #FFFFFF;
+}
+
+.dark p a {
+    color: #E0B25A;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #5D0F17;
+    color: #FFFFFF;
+    border-bottom: 2px solid #E0B25A;
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.brand-name {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 24px;
+    font-weight: 600;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.navbar nav {
+    width: 100%;
+}
+
+.menu-button {
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 18px;
+    min-height: 44px;
+    border: 2px solid #E0B25A;
+    border-radius: 8px;
+    background-color: #5D0F17;
+    color: #FFFFFF;
+}
+
+.menu-button:hover,
+.menu-button:active {
+    background-color: #7B0D22;
+}
+
+.menu {
+    display: none;
+    width: 100%;
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.menu.open {
+    display: block;
+}
+
+.menu li {
+    margin-bottom: 4px;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 14px;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.menu a:hover {
+    background-color: #7B0D22;
+}
+
+.menu a.active {
+    background-color: #E0B25A;
+    color: #240409;
+    font-weight: bold;
+}
+
+/* ---------- Buttons (CTA) ---------- */
+.button {
+    display: inline-block;
+    padding: 14px 28px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border: 2px solid #E0B25A;
+    border-radius: 8px;
+    background-color: #E0B25A;
+    color: #240409;
+}
+
+.button:hover,
+.button:active {
+    background-color: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #5D0F17;
+}
+
+.button-outline {
+    background-color: transparent;
+    color: #FFFFFF;
+}
+
+.button-outline:hover {
+    background-color: #FFFFFF;
+    color: #5D0F17;
+}
+
+.button-dark {
+    background-color: #5D0F17;
+    border-color: #5D0F17;
+    color: #FFFFFF;
+}
+
+.button-dark:hover {
+    background-color: #7B0D22;
+    border-color: #7B0D22;
+    color: #FFFFFF;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Sticky CTA fixed at bottom right */
+.sticky-cta {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    padding: 14px 22px;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #E0B25A;
+    color: #240409;
+    border: 2px solid #5D0F17;
+    border-radius: 30px;
+}
+
+.sticky-cta:hover {
+    background-color: #FFFFFF;
+}
+
+/* ---------- Hero and page headers ---------- */
+.hero {
+    padding: 48px 0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.eyebrow {
+    font-size: 14px;
+    font-weight: bold;
+    color: #E0B25A;
+    margin-bottom: 8px;
+}
+
+.page-title {
+    padding: 40px 0;
+}
+
+/* ---------- Grids and cards ---------- */
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    padding: 24px;
+    background-color: #FFFFFF;
+    border: 2px solid #E5D4D0;
+    border-radius: 12px;
+}
+
+.card:hover {
+    border-color: #5D0F17;
+}
+
+.card p {
+    max-width: none;
+}
+
+.stat-card {
+    text-align: center;
+    border-top: 4px solid #5D0F17;
+}
+
+.stat {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: #5D0F17;
+    margin-bottom: 4px;
+}
+
+.service-tag {
+    font-style: italic;
+    color: #5D0F17;
+}
+
+.small-label {
+    display: inline-block;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    background-color: #EFE2DF;
+    color: #5D0F17;
+    border-radius: 20px;
+}
+
+/* ---------- About page drop-cap ---------- */
+.story-block p:nth-of-type(1)::first-letter {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 40px;
+    font-weight: 600;
+    color: #5D0F17;
+}
+
+.area-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding-left: 0;
+}
+
+.area-list li {
+    padding: 8px 16px;
+    background-color: #FFFFFF;
+    border: 1px solid #5D0F17;
+    border-radius: 20px;
+}
+
+/* ---------- Gallery ---------- */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.gallery .wide {
+    grid-column: span 2;
+}
+
+.gallery img {
+    width: 100%;
+}
+
+.caption {
+    font-size: 14px;
+    margin-top: 6px;
+    margin-bottom: 0;
+}
+
+/* ---------- Reviews slider ---------- */
+.review-box {
+    padding: 24px;
+    background-color: #FFFFFF;
+    border: 2px solid #E0B25A;
+    border-left: 6px solid #5D0F17;
+    border-radius: 12px;
+}
+
+.review-counter {
+    font-size: 13px;
+    font-weight: bold;
+    color: #5D0F17;
+}
+
+.review-quote {
+    font-size: 18px;
+    font-style: italic;
+    max-width: 640px;
+}
+
+.review-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.small-button {
+    padding: 10px 20px;
+    min-height: 44px;
+    font-size: 16px;
+    border: 2px solid #5D0F17;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    color: #5D0F17;
+}
+
+.small-button:hover,
+.small-button.active {
+    background-color: #5D0F17;
+    color: #FFFFFF;
+}
+
+/* ---------- Brand filter ---------- */
+.filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ---------- Opening hours table (Module 3.17, 4.7) ---------- */
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px 0;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 10px 12px;
+    text-align: left;
+    border: 1px solid #E5D4D0;
+}
+
+.hours-table th {
+    background-color: #EFE2DF;
+    color: #5D0F17;
+}
+
+/* ---------- Form ---------- */
+.contact-form label {
+    display: block;
+    margin: 14px 0 6px 0;
+    font-weight: bold;
+}
+
+.contact-form .text-input {
+    width: 94%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #7B0D22;
+    border-radius: 8px;
+}
+
+.contact-form .choice {
+    display: inline-block;
+    margin: 6px 16px 6px 0;
+    font-weight: normal;
+}
+
+.contact-form .small-input {
+    width: 18px;
+    height: 18px;
+}
+
+.form-note {
+    font-size: 14px;
+    font-weight: bold;
+    color: #5D0F17;
+    margin-top: 10px;
+}
+
+.contact-form .button {
+    margin-top: 14px;
+    width: 100%;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    padding: 32px 0;
+    background-color: #300000;
+    color: #FFFFFF;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.footer a {
+    color: #E0B25A;
+}
+
+.footer p {
+    max-width: none;
+}
+
+.hindi {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* ---------- Tablet (768px and up) ---------- */
+@media (min-width: 768px) {
+    .navbar nav {
+        width: auto;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+        width: auto;
+        margin-top: 0;
+        gap: 6px;
+    }
+
+    .menu li {
+        margin-bottom: 0;
+    }
+
+    .hero-grid,
+    .grid-2,
+    .grid-4,
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grid-3 {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .brand-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+}
+
+/* ---------- Desktop (1100px and up) ---------- */
+@media (min-width: 1100px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .grid-4 {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+}

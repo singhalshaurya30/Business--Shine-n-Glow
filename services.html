@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Shine and Glow Beauty and Wellness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky top navigation bar -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a class="brand-name" href="index.html">Shine and Glow</a>
+            <button type="button" class="menu-button" id="menu-button">Menu</button>
+            <nav>
+                <ul class="menu" id="main-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title dark">
+            <div class="container">
+                <h1>Our Services</h1>
+                <p>Pricing is shared on request. Send us a Pricing Query on WhatsApp.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>What we offer</h2>
+                <div class="grid grid-2">
+                    <article class="card">
+                        <h3>Bridal and Festive Makeup</h3>
+                        <p class="service-tag">Friendly appointments, custom skin prep</p>
+                        <p>Timeless, breathable bridal and festive looks, guided calmly from pre-bridal trials to the wedding day.</p>
+                        <ul>
+                            <li>Bridal and reception makeup</li>
+                            <li>Pre-bridal skin and body rituals</li>
+                            <li>Saree and dupatta draping</li>
+                            <li>Festive and party looks</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Curated Facial and Skin Wellness</h3>
+                        <p class="service-tag">Skin-first approach</p>
+                        <p>Every facial is matched to your skin concern using authentic, sealed products from our trusted brands.</p>
+                        <ul>
+                            <li>Glass-glow and hydra facials</li>
+                            <li>Aromatherapy and herbal cleanups</li>
+                            <li>D-tan and radiance therapies</li>
+                            <li>Gentle sensitive-skin care</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Hair Spa, Cut and Styling</h3>
+                        <p class="service-tag">Nourishment and everyday manageability</p>
+                        <p>Restorative hair spas, haircuts and occasion hairstyling that protect your hair strength.</p>
+                        <ul>
+                            <li>Deep nourishing hair spa</li>
+                            <li>Haircuts and trims</li>
+                            <li>Festive blowouts and updos</li>
+                            <li>Smoothing and repair</li>
+                        </ul>
+                    </article>
+                    <article class="card">
+                        <h3>Everyday Parlour and Nail Care</h3>
+                        <p class="service-tag">Hygienic, budget-friendly, women only</p>
+                        <p>Relaxed, dependable neighbourhood care done with patience and personal attention.</p>
+                        <ul>
+                            <li>Waxing and threading</li>
+                            <li>Manicure and pedicure</li>
+                            <li>Acrylic nails and nail care</li>
+                            <li>Monthly wellness upkeep</li>
+                        </ul>
+                    </article>
+                </div>
+                <div class="button-row">
+                    <a class="button button-dark" href="contact.html">Book now</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section blush">
+            <div class="container">
+                <h2>13 trusted brands</h2>
+                <p>We use authentic products from brands we trust. Pick a group to filter.</p>
+                <!-- Filter buttons handled via event delegation in script.js -->
+                <div class="filter-row" id="brand-filters">
+                    <button type="button" class="small-button active" data-filter="all">All 13 brands</button>
+                    <button type="button" class="small-button" data-filter="wellness">Daily wellness</button>
+                    <button type="button" class="small-button" data-filter="facial">Facial and skin</button>
+                </div>
+                <div class="grid grid-3 brand-grid">
+                    <article class="card brand-card wellness">
+                        <span class="small-label">Daily Beauty and Wellness</span>
+                        <h3>Oriflame</h3>
+                        <p>Botanical skincare and everyday nourishment</p>
+                    </article>
+                    <article class="card brand-card wellness">
+                        <span class="small-label">Daily Beauty and Wellness</span>
+                        <h3>Amway</h3>
+                        <p>Clean personal care and skin nutrition</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Oxylife</h3>
+                        <p>Active oxygen radiance and brightening</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Chase by Dr. Arora</h3>
+                        <p>Aromatherapy and herbal facials</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>O3</h3>
+                        <p>Bridal and clarity facials</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Saundaryam</h3>
+                        <p>Herbal facial and anti-tan rituals</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Kanpeki</h3>
+                        <p>Japanese-inspired multi-step glass glow</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Twacha</h3>
+                        <p>Bridal, Vitamin C and hydra glow kits</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>VLCC</h3>
+                        <p>Classic skin wellness and cleanup rituals</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Lotus</h3>
+                        <p>Botanical facials and soothing glow</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>Real Aroma by Blossom Kochhar</h3>
+                        <p>Pure essential-oil aromatherapy</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>B. Asthetics by Dr. Bharti</h3>
+                        <p>Clinical, toxin-conscious facial care</p>
+                    </article>
+                    <article class="card brand-card facial">
+                        <span class="small-label">Facial and Skin Care</span>
+                        <h3>GYK</h3>
+                        <p>Professional ampoule facial and hair care</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sticky WhatsApp CTA -->
+    <a class="sticky-cta" href="https://wa.me/918860422768">WhatsApp us</a>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <p><strong>Shine and Glow Beauty and Wellness</strong></p>
+                <p>Near Open Sky School, Sector 5, Gurgaon. Full address: [TO REPLACE]</p>
+                <p>Phone: <a href="tel:+918860422768">+91 88604 22768</a></p>
+                <p>Email: [TO REPLACE]</p>
+            </div>
+            <div>
+                <p><a href="https://share.google/AS38IBAW0nRp6k8te">Find us on Google Maps</a></p>
+                <p>Instagram / Facebook: [TO REPLACE]</p>
+                <p>&copy; Shine and Glow Beauty and Wellness</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
